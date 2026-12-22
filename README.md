@@ -47,13 +47,14 @@ Every alert says why it fired and which version of the rules was active, for exa
 
 ## Results
 
-Measured on a 2-core, 8 GB Linux machine with one Flink JVM. Input and results are reproducible from a fixed seed.
+Measured on a 2-core, 8 GB Linux machine with one Flink JVM, except the full-stack row, which runs on GitHub Actions. Input and results are reproducible from a fixed seed.
 
 | What | Result |
 | --- | --- |
 | Throughput, file replay | 3,000,000 events over 50,000 cards in 35 s including JVM start, about 85,000 events/s |
 | Correctness | 1,507 of 1,507 alerts identical to an independent Python implementation |
 | Recovery | 3 × `kill -9` mid-run, same 1,507 alerts, none lost and none repeated |
+| Full stack in CI | 200,000 payments through live Kafka, Flink and Postgres, Flink worker killed mid-run: 550 of 550 alerts identical |
 | Fraud campaigns caught | 464 of 542 (86%) |
 | Precision | 100% for blocks, 70% for all alerts |
 
