@@ -1,0 +1,85 @@
+x-flink: &flink
+  build: job
+  image: tapguard-job
+  volumes: [checkpoints:/checkpoints]
+  environment:
+    FLINK_PROPERTIES: |
+      jobmanager.rpc.address: jobmanager
+      taskmanager.numberOfTaskSlots: 2
+      parallelism.default: 2
+      taskmanager.memory.process.size: 1728m
+
+services:
+  kafka:
+    image: apache/kafka:3.9.1
+    ports: ["29092:29092"]
+    environment:
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker,controller
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_LISTENERS: INTERNAL://:9092,CONTROLLER://:9093,HOST://:29092
+      KAFKA_ADVERTISED_LISTENERS: INTERNAL://kafka:9092,HOST://localhost:29092
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: INTERNAL:PLAINTEXT,CONTROLLER:PLAINTEXT,HOST:PLAINTEXT
+      KAFKA_INTER_BROKER_LISTENER_NAME: INTERNAL
+      KAFKA_AUTO_CREATE_TOPICS_ENABLE: "false"
+      # One broker is enough on a laptop. A real cluster keeps the default of 3 copies.
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+    healthcheck:
+      test: /opt/kafka/bin/kafka-topics.sh --bootstrap-server localhost:9092 --list
+      interval: 5s
+      timeout: 10s
+      retries: 20
+
+  topics:
+    image: apache/kafka:3.9.1
+    depends_on: {kafka: {condition: service_healthy}}
+    entrypoint: ["/bin/bash", "-c"]
+    command:
+      - |
+        set -e
+        create() { /opt/kafka/bin/kafka-topics.sh --bootstrap-server kafka:9092 --create --if-not-exists --topic "$$@"; }
+        create transactions --partitions 6
+        create alerts --partitions 3
+        create merchant-stats --partitions 3
+        create transactions.dead --partitions 1
+        create transactions.late --partitions 1
+        create rules --partitions 1
+
+  jobmanager:
+    <<: *flink
+    depends_on: {topics: {condition: service_completed_successfully}}
+    ports: ["8081:8081"]
+    command: standalone-job --job-classname io.tapguard.TapGuardJob --brokers kafka:9092 --checkpoint-dir file:///checkpoints
+
+  taskmanager:
+    <<: *flink
+    depends_on: [jobmanager]
+    command: taskmanager
+
+  postgres:
+    image: postgres:16
+    ports: ["5432:5432"]
+    environment: {POSTGRES_DB: tapguard, POSTGRES_USER: tapguard, POSTGRES_PASSWORD: local-only}
+    volumes: ["./sql:/docker-entrypoint-initdb.d:ro"]
+    healthcheck:
+      test: pg_isready -U tapguard -h 127.0.0.1
+      interval: 3s
+      retries: 20
+
+  alertsink:
+    build: .
+    image: tapguard-go
+    entrypoint: ["/alertsink"]
+    restart: on-failure
+    depends_on:
+      postgres: {condition: service_healthy}
+      topics: {condition: service_completed_successfully}
+    environment:
+      KAFKA_BROKERS: kafka:9092
+      DATABASE_URL: postgres://tapguard:local-only@postgres:5432/tapguard?sslmode=disable
+
+volumes:
+  checkpoints:
