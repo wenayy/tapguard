@@ -1,7 +1,21 @@
 # TapGuard
 
+<p align="center"><img src="docs/banner.svg" alt="TapGuard: real-time card fraud detection on Kafka and Flink" width="100%"></p>
+
+[![ci](https://github.com/wenayy/tapguard/actions/workflows/ci.yml/badge.svg)](https://github.com/wenayy/tapguard/actions/workflows/ci.yml)
+![Flink](https://img.shields.io/badge/Flink-1.20-E6526F?style=flat-square&logo=apacheflink&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-3.9-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![Java](https://img.shields.io/badge/Java-17-E76F00?style=flat-square&logo=openjdk&logoColor=white)
+![Go](https://img.shields.io/badge/Go-1.26-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/License-MIT-555?style=flat-square)](LICENSE)
+
 Real-time card fraud detection on Kafka and Apache Flink. TapGuard reads card payments as they happen,
 keeps a small memory of every card, and flags a payment while the fraud is still going on.
+
+[What it catches](#what-it-catches) · [Results](#results) · [Run it](#run-it) · [How it is tested](#how-it-is-tested) · [Design decisions](docs/decisions.md)
+
+## How it works
 
 ```mermaid
 flowchart LR

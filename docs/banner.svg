@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" role="img" aria-label="TapGuard: Real-time card fraud detection on Kafka and Flink">
+<rect width="1280" height="420" rx="18" fill="#0d1520"/><rect x="0" y="0" width="1280" height="420" rx="18" fill="none" stroke="#243244" stroke-width="2"/>
+<text x="64" y="104" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="60" font-weight="700" fill="#f4f7fb">TapGuard</text>
+<text x="66" y="146" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="25" fill="#a9b8c9">Real-time card fraud detection on Kafka and Flink</text>
+<rect x="64" y="184" width="203" height="78" rx="10" fill="#162231" stroke="#2c3d51" stroke-width="1.5"/>
+<text x="166" y="217" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="600" fill="#f4f7fb">Card payments</text>
+<text x="166" y="243" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#a9b8c9">Go</text>
+<path d="M274 223h16m-6-6l6 6l-6 6" fill="none" stroke="#ffb454" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="301" y="184" width="203" height="78" rx="10" fill="#162231" stroke="#2c3d51" stroke-width="1.5"/>
+<text x="403" y="217" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="600" fill="#f4f7fb">Kafka</text>
+<text x="403" y="243" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#a9b8c9">6 partitions</text>
+<path d="M511 223h16m-6-6l6 6l-6 6" fill="none" stroke="#ffb454" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="538" y="184" width="203" height="78" rx="10" fill="#33291a" stroke="#ffb454" stroke-width="1.5"/>
+<text x="640" y="217" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="600" fill="#f4f7fb">Flink job</text>
+<text x="640" y="243" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#a9b8c9">Java, state per card</text>
+<path d="M749 223h16m-6-6l6 6l-6 6" fill="none" stroke="#ffb454" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="776" y="184" width="203" height="78" rx="10" fill="#162231" stroke="#2c3d51" stroke-width="1.5"/>
+<text x="877" y="217" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="600" fill="#f4f7fb">Alerts</text>
+<text x="877" y="243" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#a9b8c9">with reasons</text>
+<path d="M986 223h16m-6-6l6 6l-6 6" fill="none" stroke="#ffb454" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1013" y="184" width="203" height="78" rx="10" fill="#162231" stroke="#2c3d51" stroke-width="1.5"/>
+<text x="1114" y="217" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="600" fill="#f4f7fb">Postgres</text>
+<text x="1114" y="243" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#a9b8c9">Go writer</text>
+<text x="64" y="336" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="38" font-weight="700" fill="#ffb454">85,000 / s</text>
+<text x="64" y="368" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#a9b8c9">events on 2 cores</text>
+<text x="352" y="336" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="38" font-weight="700" fill="#ffb454">1,507 / 1,507</text>
+<text x="352" y="368" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#a9b8c9">alerts match the reference</text>
+<text x="640" y="336" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="38" font-weight="700" fill="#ffb454">3 × kill -9</text>
+<text x="640" y="368" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#a9b8c9">no alert lost or repeated</text>
+<text x="928" y="336" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="38" font-weight="700" fill="#ffb454">100%</text>
+<text x="928" y="368" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#a9b8c9">precision on blocks (synthetic)</text>
+</svg>
