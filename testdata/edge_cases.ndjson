@@ -1,0 +1,47 @@
+{"schema_version": 1, "txn_id": "e1", "card_token": "c1", "merchant_id": "m1", "mcc": "5411", "amount_minor": 10000, "currency": "INR", "channel": "POS", "lat": 19.07, "lon": 72.87, "event_time_ms": 1767225600000}
+
+{
+[]
+null
+"text"
+42
+{"schema_version": 1, "txn_id": "e2", "card_token": "c1", "merchant_id": "m1", "mcc": "5411", "amount_minor": 10000, "currency": "INR", "channel": "POS", "lat": 19.07, "lon": 72.87, "event_time_ms": 1767225600000} trailing
+{"schema_version": 2, "txn_id": "e3", "card_token": "c1", "merchant_id": "m1", "mcc": "5411", "amount_minor": 10000, "currency": "INR", "channel": "POS", "lat": 19.07, "lon": 72.87, "event_time_ms": 1767225600000}
+{"schema_version": "1", "txn_id": "e4", "card_token": "c1", "merchant_id": "m1", "mcc": "5411", "amount_minor": 10000, "currency": "INR", "channel": "POS", "lat": 19.07, "lon": 72.87, "event_time_ms": 1767225600000}
+{"schema_version": 1.0, "txn_id": "e5", "card_token": "c1", "merchant_id": "m1", "mcc": "5411", "amount_minor": 10000, "currency": "INR", "channel": "POS", "lat": 19.07, "lon": 72.87, "event_time_ms": 1767225600000}
+{"txn_id": "e6", "card_token": "c1", "merchant_id": "m1", "mcc": "5411", "amount_minor": 10000, "currency": "INR", "channel": "POS", "lat": 19.07, "lon": 72.87, "event_time_ms": 1767225600000}
+{"schema_version": 1, "txn_id": "e7", "card_token": "c1", "merchant_id": "m1", "mcc": "5411", "amount_minor": 0, "currency": "INR", "channel": "POS", "lat": 19.07, "lon": 72.87, "event_time_ms": 1767225600000}
+{"schema_version": 1, "txn_id": "e8", "card_token": "c1", "merchant_id": "m1", "mcc": "5411", "amount_minor": -5, "currency": "INR", "channel": "POS", "lat": 19.07, "lon": 72.87, "event_time_ms": 1767225600000}
+{"schema_version": 1, "txn_id": "e9", "card_token": "c1", "merchant_id": "m1", "mcc": "5411", "amount_minor": 10.5, "currency": "INR", "channel": "POS", "lat": 19.07, "lon": 72.87, "event_time_ms": 1767225600000}
+{"schema_version": 1, "txn_id": "e10", "card_token": "c1", "merchant_id": "m1", "mcc": "5411", "amount_minor": "100", "currency": "INR", "channel": "POS", "lat": 19.07, "lon": 72.87, "event_time_ms": 1767225600000}
+{"schema_version": 1, "txn_id": "e11", "card_token": "c1", "merchant_id": "m1", "mcc": "5411", "amount_minor": true, "currency": "INR", "channel": "POS", "lat": 19.07, "lon": 72.87, "event_time_ms": 1767225600000}
+{"schema_version": 1, "txn_id": "e12", "card_token": "c1", "merchant_id": "m1", "mcc": "5411", "amount_minor": 9223372036854775808, "currency": "INR", "channel": "POS", "lat": 19.07, "lon": 72.87, "event_time_ms": 1767225600000}
+{"schema_version": 1, "txn_id": "e13", "card_token": "c1", "merchant_id": "m1", "mcc": "5411", "amount_minor": null, "currency": "INR", "channel": "POS", "lat": 19.07, "lon": 72.87, "event_time_ms": 1767225600000}
+{"schema_version": 1, "txn_id": "e14", "card_token": "c1", "merchant_id": "m1", "mcc": "5411", "amount_minor": 10000, "currency": "INR", "channel": "FAX", "lat": 19.07, "lon": 72.87, "event_time_ms": 1767225600000}
+{"schema_version": 1, "txn_id": "e15", "card_token": "c1", "merchant_id": "m1", "mcc": "5411", "amount_minor": 10000, "currency": "INR", "channel": 7, "lat": 19.07, "lon": 72.87, "event_time_ms": 1767225600000}
+{"schema_version": 1, "txn_id": "e16", "card_token": "c1", "merchant_id": "m1", "mcc": "5411", "amount_minor": 10000, "currency": "INR", "channel": "POS", "lat": 91, "lon": 72.87, "event_time_ms": 1767225600000}
+{"schema_version": 1, "txn_id": "e17", "card_token": "c1", "merchant_id": "m1", "mcc": "5411", "amount_minor": 10000, "currency": "INR", "channel": "POS", "lat": 19.07, "lon": -180.5, "event_time_ms": 1767225600000}
+{"schema_version": 1, "txn_id": "e18", "card_token": "c1", "merchant_id": "m1", "mcc": "5411", "amount_minor": 10000, "currency": "INR", "channel": "POS", "lat": "19.07", "lon": 72.87, "event_time_ms": 1767225600000}
+{"schema_version": 1, "txn_id": "e19", "card_token": "c1", "merchant_id": "m1", "mcc": "5411", "amount_minor": 10000, "currency": "INR", "channel": "POS", "lat": true, "lon": 72.87, "event_time_ms": 1767225600000}
+{"schema_version": 1, "card_token": "c1", "merchant_id": "m1", "mcc": "5411", "amount_minor": 10000, "currency": "INR", "channel": "POS", "lat": 19.07, "lon": 72.87, "event_time_ms": 1767225600000}
+{"schema_version": 1, "txn_id": 5, "card_token": "c1", "merchant_id": "m1", "mcc": "5411", "amount_minor": 10000, "currency": "INR", "channel": "POS", "lat": 19.07, "lon": 72.87, "event_time_ms": 1767225600000}
+{"schema_version": 1, "txn_id": "e20", "card_token": "c1", "merchant_id": "m1", "mcc": "5411", "amount_minor": 10000, "currency": "INR", "channel": "POS", "lat": 19.07, "lon": 72.87}
+{"schema_version": 1, "txn_id": "e21", "card_token": "c2", "merchant_id": "m1", "mcc": "5411", "amount_minor": 10000, "currency": "INR", "channel": "POS", "lat": 19.07, "lon": 72.87, "event_time_ms": 1767225600000, "extra_field": {"new": 1}}
+{"schema_version": 1, "txn_id": "e22", "card_token": "c3", "merchant_id": "m\u00fcnchen \"quoted\"", "mcc": "5411", "amount_minor": 1, "currency": "INR", "channel": "POS", "lat": 19.07, "lon": 72.87, "event_time_ms": 1767225600000}
+{"schema_version": 1, "txn_id": "e1", "card_token": "c1", "merchant_id": "m1", "mcc": "5411", "amount_minor": 10000, "currency": "INR", "channel": "POS", "lat": 19.07, "lon": 72.87, "event_time_ms": 1767225600000}
+{"schema_version": 1, "txn_id": "v0", "card_token": "c4", "merchant_id": "m1", "mcc": "5411", "amount_minor": 10000, "currency": "INR", "channel": "ECOM", "lat": 19.07, "lon": 72.87, "event_time_ms": 1767225600000}
+{"schema_version": 1, "txn_id": "v1", "card_token": "c4", "merchant_id": "m1", "mcc": "5411", "amount_minor": 10000, "currency": "INR", "channel": "ECOM", "lat": 19.07, "lon": 72.87, "event_time_ms": 1767225605000}
+{"schema_version": 1, "txn_id": "v2", "card_token": "c4", "merchant_id": "m1", "mcc": "5411", "amount_minor": 10000, "currency": "INR", "channel": "ECOM", "lat": 19.07, "lon": 72.87, "event_time_ms": 1767225610000}
+{"schema_version": 1, "txn_id": "v3", "card_token": "c4", "merchant_id": "m1", "mcc": "5411", "amount_minor": 10000, "currency": "INR", "channel": "ECOM", "lat": 19.07, "lon": 72.87, "event_time_ms": 1767225615000}
+{"schema_version": 1, "txn_id": "v4", "card_token": "c4", "merchant_id": "m1", "mcc": "5411", "amount_minor": 10000, "currency": "INR", "channel": "ECOM", "lat": 19.07, "lon": 72.87, "event_time_ms": 1767225620000}
+{"schema_version": 1, "txn_id": "v5", "card_token": "c4", "merchant_id": "m1", "mcc": "5411", "amount_minor": 10000, "currency": "INR", "channel": "ECOM", "lat": 19.07, "lon": 72.87, "event_time_ms": 1767225625000}
+{"schema_version": 1, "txn_id": "g1", "card_token": "c5", "merchant_id": "m1", "mcc": "5411", "amount_minor": 10000, "currency": "INR", "channel": "POS", "lat": 19.07, "lon": 72.87, "event_time_ms": 1767225600000}
+{"schema_version": 1, "txn_id": "g2", "card_token": "c5", "merchant_id": "m1", "mcc": "5411", "amount_minor": 10000, "currency": "INR", "channel": "POS", "lat": 28.7, "lon": 77.1, "event_time_ms": 1767226200000}
+{"schema_version": 1, "txn_id": "g3", "card_token": "c5", "merchant_id": "m1", "mcc": "5411", "amount_minor": 10000, "currency": "INR", "channel": "POS", "lat": 19.07, "lon": 72.87, "event_time_ms": 1767226260000}
+{"schema_version": 1, "txn_id": "p0", "card_token": "c6", "merchant_id": "m1", "mcc": "5411", "amount_minor": 100, "currency": "INR", "channel": "ECOM", "lat": 19.07, "lon": 72.87, "event_time_ms": 1767225600000}
+{"schema_version": 1, "txn_id": "p1", "card_token": "c6", "merchant_id": "m1", "mcc": "5411", "amount_minor": 101, "currency": "INR", "channel": "ECOM", "lat": 19.07, "lon": 72.87, "event_time_ms": 1767225620000}
+{"schema_version": 1, "txn_id": "p2", "card_token": "c6", "merchant_id": "m1", "mcc": "5411", "amount_minor": 102, "currency": "INR", "channel": "ECOM", "lat": 19.07, "lon": 72.87, "event_time_ms": 1767225640000}
+{"schema_version": 1, "txn_id": "p9", "card_token": "c6", "merchant_id": "m1", "mcc": "5411", "amount_minor": 900000, "currency": "INR", "channel": "ECOM", "lat": 19.07, "lon": 72.87, "event_time_ms": 1767225690000}
+{"schema_version": 1, "txn_id": "l1", "card_token": "c7", "merchant_id": "m1", "mcc": "5411", "amount_minor": 10000, "currency": "INR", "channel": "POS", "lat": 19.07, "lon": 72.87, "event_time_ms": 1767226500000}
+{"schema_version": 1, "txn_id": "l2", "card_token": "c7", "merchant_id": "m1", "mcc": "5411", "amount_minor": 10000, "currency": "INR", "channel": "POS", "lat": 19.07, "lon": 72.87, "event_time_ms": 1767226200000}
+{"schema_version": 1, "txn_id": "l3", "card_token": "c7", "merchant_id": "m1", "mcc": "5411", "amount_minor": 10000, "currency": "INR", "channel": "POS", "lat": 19.07, "lon": 72.87, "event_time_ms": 1767226199999}
