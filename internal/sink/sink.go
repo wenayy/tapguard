@@ -57,8 +57,9 @@ func Store(ctx context.Context, db *sql.DB, batch []Alert) (int64, error) {
 	return added, tx.Commit()
 }
 
-// NewConsumer reads only committed records, because the Flink job writes alerts
-// inside Kafka transactions, and leaves offset commits to Run.
+// NewConsumer reads only committed records and leaves offset commits to Run.
+// Alerts are written at-least-once today, so a repeat can arrive and Write drops it
+// by primary key. Read-committed keeps this correct if that topic becomes transactional.
 func NewConsumer(brokers []string, topic, group string) (*kgo.Client, error) {
 	return kgo.NewClient(
 		kgo.SeedBrokers(brokers...),
