@@ -21,7 +21,7 @@ keeps a small memory of every card, and flags a payment while the fraud is still
 flowchart LR
   gen[txgen<br/>Go] -->|transactions| K[(Kafka)]
   K --> P[parse + validate]
-  subgraph Flink job, Java
+  subgraph F ["Flink job, Java"]
     P --> S[score<br/>state per card]
     R[rules] -. broadcast .-> S
     S --> W[merchant windows]
@@ -112,6 +112,6 @@ docs/             design decisions and their trade-offs
 ## Known limits
 
 - If the Flink **JobManager** dies, this Compose setup starts from the committed Kafka offsets with empty card
-  memory. A real deployment needs Flink high availability (Kubernetes or ZooKeeper) to keep it.
+  memory, and can miss alerts that depend on earlier payments. A real deployment needs Flink high availability (Kubernetes or ZooKeeper) to keep it.
 - The device, IP address and merchant risk are not used. They are what a stealth rule would need.
 - Rules are thresholds and not a model. A model would be a fifth score next to the four rules.
