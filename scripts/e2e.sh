@@ -15,11 +15,13 @@ want=$(python3 tools/replay.py --input data/e2e/transactions.ndjson --out data/e
 go run ./cmd/txgen -count $N -rate 5000 -brokers localhost:29092 -labels data/e2e/labels.ndjson &
 sender=$!
 sleep 20
+coordinator=$(docker compose ps -q jobmanager)
 echo "killing the Flink worker"
 docker compose kill -s SIGKILL taskmanager
 sleep 5
-docker compose up -d taskmanager
+docker compose start taskmanager   # "up" may also recreate the JobManager, which is a different failure
 wait $sender
+[ "$(docker compose ps -q jobmanager)" = "$coordinator" ] || { echo "the JobManager was replaced, test is invalid"; exit 1; }
 
 for _ in $(seq 60); do
   got=$(db "SELECT count(*) FROM alerts")

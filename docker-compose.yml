@@ -1,5 +1,4 @@
 x-flink: &flink
-  build: job
   image: tapguard-job
   volumes: [checkpoints:/checkpoints]
   environment:
@@ -50,6 +49,7 @@ services:
 
   jobmanager:
     <<: *flink
+    build: job                    # built once, so both Flink containers run the same image
     depends_on: {topics: {condition: service_completed_successfully}}
     ports: ["8081:8081"]
     command: standalone-job --job-classname io.tapguard.TapGuardJob --brokers kafka:9092 --checkpoint-dir file:///checkpoints
