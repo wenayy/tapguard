@@ -1,0 +1,9 @@
+[project]
+name = "tapguard-rules"
+version = "1.0.0"
+description = "Reference implementation and verification tools for TapGuard"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["rules", "tools"]
+testpaths = ["rules/tests"]
